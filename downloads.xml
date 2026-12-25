@@ -5,7 +5,7 @@
     <name>Albanian</name>
     <download>https://github.com/translation-creative-graphics/easysocial/releases/download/latest/com_easysocial_sq-AL.zip</download>
     <size>115166</size>
-    <updated>2026-12-25 07:17:32</updated>
+    <updated>2026-12-25 19:23:04</updated>
     <progress>26</progress>
   </language>
   <language>
@@ -13,7 +13,7 @@
     <name>Arabic</name>
     <download>https://github.com/translation-creative-graphics/easysocial/releases/download/latest/com_easysocial_ar-SA.zip</download>
     <size>236506</size>
-    <updated>2026-12-25 07:17:32</updated>
+    <updated>2026-12-25 19:23:04</updated>
     <progress>54</progress>
   </language>
   <language>
@@ -21,7 +21,7 @@
     <name>Bulgarian</name>
     <download>https://github.com/translation-creative-graphics/easysocial/releases/download/latest/com_easysocial_bg-BG.zip</download>
     <size>148959</size>
-    <updated>2026-12-25 07:17:32</updated>
+    <updated>2026-12-25 19:23:04</updated>
     <progress>32</progress>
   </language>
   <language>
@@ -37,7 +37,7 @@
     <name>Chinese (Simplified)</name>
     <download>https://github.com/translation-creative-graphics/easysocial/releases/download/latest/com_easysocial_zh-CN.zip</download>
     <size>285287</size>
-    <updated>2026-12-25 07:17:32</updated>
+    <updated>2026-12-25 19:23:04</updated>
     <progress>71</progress>
   </language>
   <language>
@@ -53,7 +53,7 @@
     <name>Czech</name>
     <download>https://github.com/translation-creative-graphics/easysocial/releases/download/latest/com_easysocial_cs-CZ.zip</download>
     <size>309878</size>
-    <updated>2026-12-25 07:17:32</updated>
+    <updated>2026-12-25 19:23:04</updated>
     <progress>69</progress>
   </language>
   <language>
@@ -68,8 +68,8 @@
     <code>nl-NL</code>
     <name>Dutch</name>
     <download>https://github.com/translation-creative-graphics/easysocial/releases/download/latest/com_easysocial_nl-NL.zip</download>
-    <size>417107</size>
-    <updated>2026-12-25 07:17:32</updated>
+    <size>417095</size>
+    <updated>2026-12-25 19:23:04</updated>
     <progress>85</progress>
   </language>
   <language>
@@ -85,7 +85,7 @@
     <name>French</name>
     <download>https://github.com/translation-creative-graphics/easysocial/releases/download/latest/com_easysocial_fr-FR.zip</download>
     <size>288792</size>
-    <updated>2026-12-25 07:17:32</updated>
+    <updated>2026-12-25 19:23:04</updated>
     <progress>66</progress>
   </language>
   <language>
@@ -93,7 +93,7 @@
     <name>Galician</name>
     <download>https://github.com/translation-creative-graphics/easysocial/releases/download/latest/com_easysocial_gl-ES.zip</download>
     <size>177984</size>
-    <updated>2026-12-25 07:17:32</updated>
+    <updated>2026-12-25 19:23:04</updated>
     <progress>43</progress>
   </language>
   <language>
@@ -109,7 +109,7 @@
     <name>Greek</name>
     <download>https://github.com/translation-creative-graphics/easysocial/releases/download/latest/com_easysocial_el-GR.zip</download>
     <size>195386</size>
-    <updated>2026-12-25 07:17:32</updated>
+    <updated>2026-12-25 19:23:04</updated>
     <progress>29</progress>
   </language>
   <language>
@@ -125,7 +125,7 @@
     <name>Hungarian</name>
     <download>https://github.com/translation-creative-graphics/easysocial/releases/download/latest/com_easysocial_hu-HU.zip</download>
     <size>295033</size>
-    <updated>2026-12-25 07:17:32</updated>
+    <updated>2026-12-25 19:23:04</updated>
     <progress>65</progress>
   </language>
   <language>
@@ -133,7 +133,7 @@
     <name>Italian</name>
     <download>https://github.com/translation-creative-graphics/easysocial/releases/download/latest/com_easysocial_it-IT.zip</download>
     <size>322280</size>
-    <updated>2026-12-25 07:17:32</updated>
+    <updated>2026-12-25 19:23:04</updated>
     <progress>74</progress>
   </language>
   <language>
@@ -141,7 +141,7 @@
     <name>Japanese</name>
     <download>https://github.com/translation-creative-graphics/easysocial/releases/download/latest/com_easysocial_ja-JP.zip</download>
     <size>226184</size>
-    <updated>2026-12-25 07:17:32</updated>
+    <updated>2026-12-25 19:23:04</updated>
     <progress>55</progress>
   </language>
   <language>
@@ -149,7 +149,7 @@
     <name>Kazakh</name>
     <download>https://github.com/translation-creative-graphics/easysocial/releases/download/latest/com_easysocial_kk-KZ.zip</download>
     <size>162882</size>
-    <updated>2026-12-25 07:17:32</updated>
+    <updated>2026-12-25 19:22:38</updated>
     <progress>28</progress>
   </language>
   <language>
@@ -157,7 +157,7 @@
     <name>Norwegian</name>
     <download>https://github.com/translation-creative-graphics/easysocial/releases/download/latest/com_easysocial_nb-NO.zip</download>
     <size>259164</size>
-    <updated>2026-12-25 07:17:32</updated>
+    <updated>2026-12-25 19:23:04</updated>
     <progress>63</progress>
   </language>
   <language>
@@ -165,7 +165,7 @@
     <name>Persian</name>
     <download>https://github.com/translation-creative-graphics/easysocial/releases/download/latest/com_easysocial_fa-IR.zip</download>
     <size>200418</size>
-    <updated>2026-12-25 07:17:32</updated>
+    <updated>2026-12-25 19:23:04</updated>
     <progress>46</progress>
   </language>
   <language>
@@ -173,7 +173,7 @@
     <name>Polish</name>
     <download>https://github.com/translation-creative-graphics/easysocial/releases/download/latest/com_easysocial_pl-PL.zip</download>
     <size>362577</size>
-    <updated>2026-12-25 07:17:32</updated>
+    <updated>2026-12-25 19:23:04</updated>
     <progress>82</progress>
   </language>
   <language>
@@ -181,7 +181,7 @@
     <name>Portuguese</name>
     <download>https://github.com/translation-creative-graphics/easysocial/releases/download/latest/com_easysocial_pt-PT.zip</download>
     <size>242361</size>
-    <updated>2026-12-25 07:17:32</updated>
+    <updated>2026-12-25 19:23:04</updated>
     <progress>56</progress>
   </language>
   <language>
@@ -189,7 +189,7 @@
     <name>Portuguese (Brazil)</name>
     <download>https://github.com/translation-creative-graphics/easysocial/releases/download/latest/com_easysocial_pt-BR.zip</download>
     <size>209386</size>
-    <updated>2026-12-25 07:17:32</updated>
+    <updated>2026-12-25 19:23:04</updated>
     <progress>49</progress>
   </language>
   <language>
@@ -197,7 +197,7 @@
     <name>Romanian</name>
     <download>https://github.com/translation-creative-graphics/easysocial/releases/download/latest/com_easysocial_ro-RO.zip</download>
     <size>186944</size>
-    <updated>2026-12-25 07:17:32</updated>
+    <updated>2026-12-25 19:23:04</updated>
     <progress>44</progress>
   </language>
   <language>
@@ -205,15 +205,15 @@
     <name>Russian</name>
     <download>https://github.com/translation-creative-graphics/easysocial/releases/download/latest/com_easysocial_ru-RU.zip</download>
     <size>139394</size>
-    <updated>2026-12-25 07:17:32</updated>
-    <progress>21</progress>
+    <updated>2026-12-25 19:23:04</updated>
+    <progress>20</progress>
   </language>
   <language>
     <code>sk-SK</code>
     <name>Slovak</name>
     <download>https://github.com/translation-creative-graphics/easysocial/releases/download/latest/com_easysocial_sk-SK.zip</download>
     <size>178761</size>
-    <updated>2026-12-25 07:17:32</updated>
+    <updated>2026-12-25 19:23:02</updated>
     <progress>42</progress>
   </language>
   <language>
@@ -221,7 +221,7 @@
     <name>Slovenian</name>
     <download>https://github.com/translation-creative-graphics/easysocial/releases/download/latest/com_easysocial_sl-SI.zip</download>
     <size>287087</size>
-    <updated>2026-12-25 07:17:32</updated>
+    <updated>2026-12-25 19:23:04</updated>
     <progress>66</progress>
   </language>
   <language>
@@ -229,7 +229,7 @@
     <name>Spanish</name>
     <download>https://github.com/translation-creative-graphics/easysocial/releases/download/latest/com_easysocial_es-ES.zip</download>
     <size>335513</size>
-    <updated>2026-12-25 07:17:32</updated>
+    <updated>2026-12-25 19:23:04</updated>
     <progress>76</progress>
   </language>
   <language>
@@ -237,7 +237,7 @@
     <name>Swedish</name>
     <download>https://github.com/translation-creative-graphics/easysocial/releases/download/latest/com_easysocial_sv-SE.zip</download>
     <size>225103</size>
-    <updated>2026-12-25 07:17:32</updated>
+    <updated>2026-12-25 19:23:04</updated>
     <progress>57</progress>
   </language>
   <language>
@@ -245,7 +245,7 @@
     <name>Turkish</name>
     <download>https://github.com/translation-creative-graphics/easysocial/releases/download/latest/com_easysocial_tr-TR.zip</download>
     <size>350704</size>
-    <updated>2026-12-25 07:17:32</updated>
+    <updated>2026-12-25 19:23:02</updated>
     <progress>83</progress>
   </language>
   <language>
@@ -253,7 +253,7 @@
     <name>Ukrainian</name>
     <download>https://github.com/translation-creative-graphics/easysocial/releases/download/latest/com_easysocial_uk-UA.zip</download>
     <size>203957</size>
-    <updated>2026-12-25 07:17:32</updated>
+    <updated>2026-12-25 19:23:04</updated>
     <progress>32</progress>
   </language>
   <language>
@@ -261,7 +261,7 @@
     <name>Vietnamese</name>
     <download>https://github.com/translation-creative-graphics/easysocial/releases/download/latest/com_easysocial_vi-VN.zip</download>
     <size>210366</size>
-    <updated>2026-12-25 07:17:32</updated>
+    <updated>2026-12-25 19:23:04</updated>
     <progress>49</progress>
   </language>
 </languages>
