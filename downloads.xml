@@ -4,7 +4,7 @@
     <code>sq-AL</code>
     <name>Albanian</name>
     <download>https://github.com/translation-creative-graphics/easysocial/releases/download/latest/com_easysocial_sq-AL.zip</download>
-    <size>117824</size>
+    <size>117825</size>
     <updated>2026-12-28 17:26:16</updated>
     <progress>26</progress>
   </language>
@@ -12,7 +12,7 @@
     <code>ar-SA</code>
     <name>Arabic</name>
     <download>https://github.com/translation-creative-graphics/easysocial/releases/download/latest/com_easysocial_ar-SA.zip</download>
-    <size>239166</size>
+    <size>239167</size>
     <updated>2026-12-28 17:22:43</updated>
     <progress>54</progress>
   </language>
@@ -20,7 +20,7 @@
     <code>bg-BG</code>
     <name>Bulgarian</name>
     <download>https://github.com/translation-creative-graphics/easysocial/releases/download/latest/com_easysocial_bg-BG.zip</download>
-    <size>151618</size>
+    <size>151619</size>
     <updated>2026-12-28 17:22:43</updated>
     <progress>31</progress>
   </language>
@@ -28,7 +28,7 @@
     <code>ca-ES</code>
     <name>Catalan</name>
     <download>https://github.com/translation-creative-graphics/easysocial/releases/download/latest/com_easysocial_ca-ES.zip</download>
-    <size>121295</size>
+    <size>121296</size>
     <updated>2026-12-28 17:22:43</updated>
     <progress>26</progress>
   </language>
@@ -36,7 +36,7 @@
     <code>zh-CN</code>
     <name>Chinese (Simplified)</name>
     <download>https://github.com/translation-creative-graphics/easysocial/releases/download/latest/com_easysocial_zh-CN.zip</download>
-    <size>287946</size>
+    <size>287947</size>
     <updated>2026-12-28 17:22:43</updated>
     <progress>71</progress>
   </language>
@@ -52,7 +52,7 @@
     <code>cs-CZ</code>
     <name>Czech</name>
     <download>https://github.com/translation-creative-graphics/easysocial/releases/download/latest/com_easysocial_cs-CZ.zip</download>
-    <size>312538</size>
+    <size>312539</size>
     <updated>2026-12-28 17:22:43</updated>
     <progress>68</progress>
   </language>
@@ -84,7 +84,7 @@
     <code>fr-FR</code>
     <name>French</name>
     <download>https://github.com/translation-creative-graphics/easysocial/releases/download/latest/com_easysocial_fr-FR.zip</download>
-    <size>366538</size>
+    <size>366539</size>
     <updated>2026-12-28 17:22:43</updated>
     <progress>78</progress>
   </language>
@@ -100,8 +100,8 @@
     <code>de-DE</code>
     <name>German</name>
     <download>https://github.com/translation-creative-graphics/easysocial/releases/download/latest/com_easysocial_de-DE.zip</download>
-    <size>467573</size>
-    <updated>2026-12-28 17:17:50</updated>
+    <size>467568</size>
+    <updated>2026-12-29 17:32:40</updated>
     <progress>99</progress>
   </language>
   <language>
@@ -116,7 +116,7 @@
     <code>he-IL</code>
     <name>Hebrew</name>
     <download>https://github.com/translation-creative-graphics/easysocial/releases/download/latest/com_easysocial_he-IL.zip</download>
-    <size>24837</size>
+    <size>24838</size>
     <updated>2026-12-28 17:22:43</updated>
     <progress>0</progress>
   </language>
@@ -140,7 +140,7 @@
     <code>ja-JP</code>
     <name>Japanese</name>
     <download>https://github.com/translation-creative-graphics/easysocial/releases/download/latest/com_easysocial_ja-JP.zip</download>
-    <size>228844</size>
+    <size>228845</size>
     <updated>2026-12-28 17:22:43</updated>
     <progress>55</progress>
   </language>
@@ -172,7 +172,7 @@
     <code>pl-PL</code>
     <name>Polish</name>
     <download>https://github.com/translation-creative-graphics/easysocial/releases/download/latest/com_easysocial_pl-PL.zip</download>
-    <size>365237</size>
+    <size>365238</size>
     <updated>2026-12-28 17:22:43</updated>
     <progress>81</progress>
   </language>
@@ -180,7 +180,7 @@
     <code>pt-PT</code>
     <name>Portuguese</name>
     <download>https://github.com/translation-creative-graphics/easysocial/releases/download/latest/com_easysocial_pt-PT.zip</download>
-    <size>245020</size>
+    <size>245022</size>
     <updated>2026-12-28 17:22:43</updated>
     <progress>56</progress>
   </language>
@@ -244,7 +244,7 @@
     <code>tr-TR</code>
     <name>Turkish</name>
     <download>https://github.com/translation-creative-graphics/easysocial/releases/download/latest/com_easysocial_tr-TR.zip</download>
-    <size>353364</size>
+    <size>353365</size>
     <updated>2026-12-28 17:22:43</updated>
     <progress>82</progress>
   </language>
